@@ -116,8 +116,11 @@ local print = (function(realPrint)
         {"Lighting", 75, "Lighting"}, {"Tracers", 80, "Tracers"}, {"No hands", 84, "Hands"},
         {"Finishers", 88, "Finishers and charms"}, {"Health bar", 92, "Health bar"}, {"Scopes", 94, "Scopes"},
         {"Buttons", 97, "Buttons"}, {"Health:", 100, "Done"}}
+    -- "Left default" isn't one: a skin without a viewmodel script is left
+    -- default every run, and as a problem it failed every Save & Apply, which
+    -- then redid all weapons next time.
     local PROBLEM = {"error", "Error", "Couldn't", "couldn't", "can't", "not applied", "Not swapped",
-        "Not in the game's", "Skipped", "Left default", "not loaded yet", "still isn't reporting",
+        "Not in the game's", "Skipped", "not loaded yet", "still isn't reporting",
         "slow memory scan", "no longer fits", "isn't a"}
     return function(...)
         realPrint(...)
