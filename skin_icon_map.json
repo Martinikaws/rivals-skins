@@ -65,6 +65,12 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-a4d6fe27332d9e8390a89e017fc84859/150/150/Image/Png/noFilter",
       "assetId": "140228738718621",
       "rarity": "Common"
+    },
+    "Gothic Rifle": {
+      "src": "assets/images/gothic-rifle.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-5cfe6fe16fcaf405355844637591311e/150/150/Image/Png/noFilter",
+      "assetId": "124295777941178",
+      "rarity": "Legendary"
     }
   },
   "Battle Axe": {
@@ -263,6 +269,12 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-8674b0ae1f86bb769bade010391279d8/150/150/Image/Png/noFilter",
       "assetId": "135012309412679",
       "rarity": "Common"
+    },
+    "Shady Chicken Burst": {
+      "src": "assets/images/shady-chicken-burst.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-6b36ff9d8ebfab631f5b8f84e9c8d09d/150/150/Image/Png/noFilter",
+      "assetId": "134703354669459",
+      "rarity": "Rare"
     }
   },
   "Chainsaw": {
@@ -641,6 +653,12 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-6fc74a09904738aba7c2c081e02a3218/150/150/Image/Png/noFilter",
       "assetId": "95985016411441",
       "rarity": "Legendary"
+    },
+    "Arch Energy Rifle": {
+      "src": "assets/images/arch-energy-rifle.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-3dc99eee8b77e0cb534790a389b07da8/150/150/Image/Png/noFilter",
+      "assetId": "102610226847610",
+      "rarity": "Mythical"
     }
   },
   "Exogun": {
@@ -697,6 +715,18 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-769fd9f96949c905cd89011d8cc5abf0/150/150/Image/Png/noFilter",
       "assetId": "17672060360",
       "rarity": "Rare"
+    },
+    "Redman Exogun": {
+      "src": "assets/images/redman-exogun.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-439f02bdbdb35145c149ab803dbe65f5/150/150/Image/Png/noFilter",
+      "assetId": "74474414719419",
+      "rarity": "Legendary"
+    },
+    "Gothic Exogun": {
+      "src": "assets/images/gothic-exogun.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-b2da34a4758bb22f793a2ca198f2f3a7/150/150/Image/Png/noFilter",
+      "assetId": "88332782075679",
+      "rarity": "Legendary"
     }
   },
   "Fists": {
@@ -1175,6 +1205,12 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-7b2d1a2c40066191d6359b4b7cd2b84c/150/150/Image/Png/noFilter",
       "assetId": "18766860114",
       "rarity": "Rare"
+    },
+    "Mineralite Launcher": {
+      "src": "assets/images/mineralite-launcher.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-5f3f3c542bc532f9057c4bdfb5e7f0cb/150/150/Image/Png/noFilter",
+      "assetId": "96751866939398",
+      "rarity": "Rare"
     }
   },
   "Gunblade": {
@@ -1550,6 +1586,12 @@
       "src": "assets/images/karambat.png",
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-e78f1467ef698183f3e897c2799be61d/150/150/Image/Png/noFilter",
       "assetId": "77250751309827",
+      "rarity": "Legendary"
+    },
+    "Gothic Knife": {
+      "src": "assets/images/gothic-knife.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-16977a746e0a5c72dbc5b43cfa69bacc/150/150/Image/Png/noFilter",
+      "assetId": "100190669083085",
       "rarity": "Legendary"
     }
   },
@@ -1973,6 +2015,12 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-b77c9778a7022e374a0acfc7b125b60a/150/150/Image/Png/noFilter",
       "assetId": "70578055340962",
       "rarity": "Rare"
+    },
+    "DIY RPKEY": {
+      "src": "assets/images/diy-rpkey.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-7a6f84feda245c981b950e2155b9f783/150/150/Image/Png/noFilter",
+      "assetId": "140603792070249",
+      "rarity": "Legendary"
     }
   },
   "Revolver": {
@@ -2078,6 +2126,12 @@
       "src": "assets/images/tombstone-shield.png",
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-6cd36c85166d59276a18fdc68db9eefb/150/150/Image/Png/noFilter",
       "assetId": "125895528641243",
+      "rarity": "Common"
+    },
+    "Arena Wall": {
+      "src": "assets/images/arena-wall.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-620771449e120369d8d005398cbc73ef/150/150/Image/Png/noFilter",
+      "assetId": "93644415084045",
       "rarity": "Common"
     }
   },
@@ -2209,6 +2263,12 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-6b5407d4bc7967f0df14ecd12f91c959/150/150/Image/Png/noFilter",
       "assetId": "17825996537",
       "rarity": "Rare"
+    },
+    "Gothic Pickaxe": {
+      "src": "assets/images/gothic-pickaxe.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-602d3bb776c68569d52f29d2490bb450/150/150/Image/Png/noFilter",
+      "assetId": "85291165034948",
+      "rarity": "Legendary"
     }
   },
   "Shorty": {
@@ -2843,6 +2903,12 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-a6fb8af146abce08ca7c6de826ac52af/150/150/Image/Png/noFilter",
       "assetId": "88975601634708",
       "rarity": "Rare"
+    },
+    "Gothic Horn": {
+      "src": "assets/images/gothic-horn.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-96062197ceda94ba6fa5ae2ad8f06137/150/150/Image/Png/noFilter",
+      "assetId": "133426916370940",
+      "rarity": "Legendary"
     }
   },
   "Warper": {
@@ -2999,6 +3065,20 @@
       "cdnUrl": "https://tr.rbxcdn.com/180DAY-6a7a88a31e6dcf79fea2129efc3c49f8/150/150/Image/Png/noFilter",
       "assetId": "72652070473236",
       "rarity": "Mythical"
+    }
+  },
+  "Holodome": {
+    "Standard": {
+      "src": "assets/images/holodome.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-d49efdcc36680e7327264bab3ace865e/150/150/Image/Png/noFilter",
+      "assetId": "75979564717669",
+      "rarity": "Common"
+    },
+    "Glorious Holodome": {
+      "src": "assets/images/glorious-holodome.png",
+      "cdnUrl": "https://tr.rbxcdn.com/180DAY-43e2a6960111b99f5f47f193f19cf6cd/150/150/Image/Png/noFilter",
+      "assetId": "75767595923606",
+      "rarity": "Common"
     }
   }
 }

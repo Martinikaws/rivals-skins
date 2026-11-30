@@ -744,6 +744,7 @@ local ITEM_ICONS = {
         ["Drum Gun"] = "rbxassetid://111251887761435",
         ["Gingerbread Augmented Rifle"] = "rbxassetid://85584922619813",
         ["Glorious Assault Rifle"] = "rbxassetid://130669996688265",
+        ["Gothic Rifle"] = "rbxassetid://124295777941178",
         ["Pearl Rifle"] = "rbxassetid://135277426561503",
         ["Phoenix Rifle"] = "rbxassetid://140228738718621",
     },
@@ -783,6 +784,7 @@ local ITEM_ICONS = {
         ["Pine Burst"] = "rbxassetid://132753732294083",
         ["Pixel Burst"] = "rbxassetid://102648809593259",
         ["Sand Bullpup Burst"] = "rbxassetid://130731663986683",
+        ["Shady Chicken Burst"] = "rbxassetid://134703354669459",
         ["Spectral Burst"] = "rbxassetid://135012309412679",
     },
     ["Chainsaw"] = {
@@ -849,6 +851,7 @@ local ITEM_ICONS = {
     ["Energy Rifle"] = {
         ["Standard"] = "rbxassetid://110259279810005",
         ["Apex Rifle"] = "rbxassetid://88144772234151",
+        ["Arch Energy Rifle"] = "rbxassetid://102610226847610",
         ["Enerkey Rifle"] = "rbxassetid://80940171527853",
         ["Glorious Energy Rifle"] = "rbxassetid://72632815443247",
         ["Hacker Rifle"] = "rbxassetid://122816271917525",
@@ -862,9 +865,11 @@ local ITEM_ICONS = {
         ["Standard"] = "rbxassetid://17344796376",
         ["Exogourd"] = "rbxassetid://137140750597688",
         ["Glorious Exogun"] = "rbxassetid://129125201034206",
+        ["Gothic Exogun"] = "rbxassetid://88332782075679",
         ["Midnight Festive Exogun"] = "rbxassetid://127612442529810",
         ["Pearl Exogun"] = "rbxassetid://77698515863000",
         ["Ray Gun"] = "rbxassetid://18766861454",
+        ["Redman Exogun"] = "rbxassetid://74474414719419",
         ["Repulsor"] = "rbxassetid://109263387714628",
         ["Singularity"] = "rbxassetid://17676876756",
         ["Wondergun"] = "rbxassetid://17672060360",
@@ -957,6 +962,7 @@ local ITEM_ICONS = {
         ["Coconut Launcher"] = "rbxassetid://77621998397460",
         ["Gearnade Launcher"] = "rbxassetid://133756750612042",
         ["Glorious Grenade Launcher"] = "rbxassetid://134130354519919",
+        ["Mineralite Launcher"] = "rbxassetid://96751866939398",
         ["Skull Launcher"] = "rbxassetid://103257281022910",
         ["Snowball Launcher"] = "rbxassetid://112349955391111",
         ["Swashbuckler"] = "rbxassetid://17821233828",
@@ -987,6 +993,10 @@ local ITEM_ICONS = {
         ["Stealth Handgun"] = "rbxassetid://124919185835138",
         ["Towerstone Handgun"] = "rbxassetid://88654252790032",
         ["Warp Handgun"] = "rbxassetid://102974911528828",
+    },
+    ["Holodome"] = {
+        ["Standard"] = "rbxassetid://75979564717669",
+        ["Glorious Holodome"] = "rbxassetid://75767595923606",
     },
     ["Jump Pad"] = {
         ["Standard"] = "rbxassetid://79459600453621",
@@ -1024,6 +1034,7 @@ local ITEM_ICONS = {
         ["Candy Cane"] = "rbxassetid://124021545052910",
         ["Chancla"] = "rbxassetid://17672060795",
         ["Glorious Knife"] = "rbxassetid://77448895595314",
+        ["Gothic Knife"] = "rbxassetid://100190669083085",
         ["Karambat"] = "rbxassetid://77250751309827",
         ["Karambit"] = "rbxassetid://18766863586",
         ["Keylisong"] = "rbxassetid://100084654831857",
@@ -1104,6 +1115,7 @@ local ITEM_ICONS = {
     ["RPG"] = {
         ["Standard"] = "rbxassetid://17160802243",
         ["Cupcake Launcher"] = "rbxassetid://100541838356180",
+        ["DIY RPKEY"] = "rbxassetid://140603792070249",
         ["Firework Launcher"] = "rbxassetid://75233372670156",
         ["Glorious RPG"] = "rbxassetid://130506879885802",
         ["Nuke Launcher"] = "rbxassetid://17672061995",
@@ -1128,6 +1140,7 @@ local ITEM_ICONS = {
     },
     ["Riot Shield"] = {
         ["Standard"] = "rbxassetid://121172272442833",
+        ["Arena Wall"] = "rbxassetid://93644415084045",
         ["Broken Surfboard"] = "rbxassetid://114987869792187",
         ["Door"] = "rbxassetid://79242603995428",
         ["Energy Shield"] = "rbxassetid://90215439337413",
@@ -1155,6 +1168,7 @@ local ITEM_ICONS = {
         ["Cryo Scythe"] = "rbxassetid://119930754357379",
         ["Crystal Scythe"] = "rbxassetid://73971549402646",
         ["Glorious Scythe"] = "rbxassetid://115811939422419",
+        ["Gothic Pickaxe"] = "rbxassetid://85291165034948",
         ["Keythe"] = "rbxassetid://114560926055433",
         ["Palm Scythe"] = "rbxassetid://97379805071194",
         ["Plastic Flamingo"] = "rbxassetid://112023194890462",
@@ -1280,6 +1294,7 @@ local ITEM_ICONS = {
         ["Air Horn"] = "rbxassetid://111168146142976",
         ["Boneclaw Horn"] = "rbxassetid://138360812591331",
         ["Glorious War Horn"] = "rbxassetid://96293355496772",
+        ["Gothic Horn"] = "rbxassetid://133426916370940",
         ["Lifeguard Whistle"] = "rbxassetid://93791958663348",
         ["Mammoth Horn"] = "rbxassetid://93076834584542",
         ["Megaphone"] = "rbxassetid://107074211847347",
@@ -1341,6 +1356,7 @@ local STANDARD_ICON_MAP = {
     ["rbxassetid://131231034374465"] = "Gunblade",
     ["rbxassetid://17160801282"] = "Handgun",
     ["rbxassetid://79459600453621"] = "Jump Pad",
+    ["rbxassetid://75979564717669"] = "Holodome",
     ["rbxassetid://17160801158"] = "Katana",
     ["rbxassetid://17160800983"] = "Knife",
     ["rbxassetid://81478141693597"] = "Maul",
@@ -1925,6 +1941,7 @@ local MISC_SPECIAL_MAP = {
     ["Bounce House"] = { JumpPads = "Bounce House" },
     ["Shady Chicken Sandwich"] = { JumpPads = "Shady Chicken Sandwich" },
     ["Glorious Jump Pad"] = { JumpPads = "Glorious Jump Pad" },
+    ["Glorious Holodome"] = { Holodomes = "Glorious Holodome" },
     ["Spider Web"] = { JumpPads = "Spider Web" },
     ["Jolly Man"] = { JumpPads = "Jolly Man" },
     ["Flamingo Floatie"] = { JumpPads = "Flamingo Floatie" },
@@ -2465,10 +2482,10 @@ end
 -- thread keeps its global state. Build 02c37bc (Sep 30 2026) had tt +1,
 -- lsizenode +4, global state +0x68; cec3ad5 (Oct 2026) moved tt back to +0.
 -- So they are found at runtime (ROUTE.detect) instead of being hard-coded.
--- Defaults: Roblox build 5a21b87 (ModuleScript thread +0x168, registry slot
--- +0x170, tag at byte +1, global state +0x38, array +0x28); ROUTE.detect
--- looks again when they don't fit.
-local ROUTE = {thread = 0x168, slot = 0x170, globalState = 0x38, registry = 0x618, node = 0x18, array = 0x28,
+-- Defaults: Roblox build 2c6fd5e (Nov 2026: ModuleScript thread +0x130,
+-- registry slot +0x150, tag at byte +1, global state +0x68, registry +0x618,
+-- array +0x20, nodes +0x28); ROUTE.detect looks again when they don't fit.
+local ROUTE = {thread = 0x130, slot = 0x150, globalState = 0x68, registry = 0x618, node = 0x28, array = 0x20,
     sizearray = 8, tt = 1, lsize = 4}
 local TAG_TABLE, TAG_THREAD, TAG_STRING = 7, 10, 6
 
@@ -3565,7 +3582,8 @@ local function applySkinSwapper()
                     local spec = MISC_SPECIAL_MAP[skinTarget]
                     if spec then
                         for folderName, itemName in pairs(spec) do
-                            local folder = mi:FindFirstChild(folderName)
+                            -- Holodomes sits in Assets itself, not in Misc.
+                            local folder = mi:FindFirstChild(folderName) or (A and A:FindFirstChild(folderName))
                             if folder then
 
                                 -- These folders belong to one item, whose plain look is
@@ -5670,10 +5688,10 @@ local function applyTracersEffect()
             end
             return nil
         end
-        -- Proto layouts: build 4ea8e85, 5a21b87, 9ac8595, 11f155f3, cec3ad5, 02c37bc, then the older one.
+        -- Proto layouts: build 2c6fd5e, 4ea8e85, 5a21b87, 9ac8595, 11f155f3, cec3ad5, 02c37bc, then the older one.
         -- Every layout is tried for an exact 800 first, so a stray constant on
         -- a wrong layout can't pass for an earlier run's speed.
-        local PATHS = {{0x38, 0x28}, {0x58, 0x80}, {0x30, 0x48}, {0x18, 0x20}, {0x48, 0x20}, {0x28, 0x48}, {0x20, 0x38, 8}}
+        local PATHS = {{0x10, 0x70}, {0x38, 0x28}, {0x58, 0x80}, {0x30, 0x48}, {0x18, 0x20}, {0x48, 0x20}, {0x28, 0x48}, {0x20, 0x38, 8}}
         local k
         for pass = 1, 2 do
             for _, pth in ipairs(PATHS) do
